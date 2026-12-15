@@ -143,7 +143,7 @@ export default function ContactPage() {
             booking.
           </p>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
             {/* Primary / office (sole NAP anchor) */}
             <div className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
               <p className="text-xs font-semibold uppercase tracking-wide text-sky-700">
@@ -222,6 +222,53 @@ export default function ContactPage() {
               </div>
             ))}
           </div>
+
+          {/* Things to do near a departure point (sourced, see lib/site.ts) */}
+          {locations.departurePoints.map((dp) =>
+            "nearby" in dp ? (
+              <div
+                key={`${dp.name}-nearby`}
+                className="mt-10 rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200"
+              >
+                <h3 className="text-xl font-bold text-slate-900">
+                  {dp.nearby.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                  {dp.nearby.intro}
+                </p>
+                <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+                  {dp.nearby.items.map((item) => (
+                    <li key={item.name} className="text-sm leading-relaxed">
+                      <span className="font-semibold text-slate-900">
+                        {item.name}
+                      </span>
+                      <span className="block text-slate-600">{item.detail}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-5 text-xs text-slate-500">
+                  Trail and park details from{" "}
+                  <a
+                    href={dp.nearby.sourceHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-slate-700"
+                  >
+                    {dp.nearby.sourceLabel}
+                  </a>
+                  . Conditions can change, so check before you go.{" "}
+                  <a
+                    href={dp.nearby.mapHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium text-sky-600 hover:text-sky-700"
+                  >
+                    Download the park&rsquo;s hiking map &rarr;
+                  </a>
+                </p>
+              </div>
+            ) : null,
+          )}
 
           {locations.pickupLocations.length > 0 && (
             <p className="mt-6 text-sm text-slate-500">

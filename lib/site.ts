@@ -69,6 +69,63 @@ export const siteConfig = {
         speciesHref: "/species#striped-bass",
         fishery: "Seasonal striped bass.",
       },
+      {
+        // Owner-requested departure point (2026-12-14). Address, coordinates
+        // and marina line are from Palisades Interstate Park public sources
+        // (njpalisades.org; Englewood Picnic Area GPS) — VERIFY with owner.
+        name: "Englewood Boat Basin",
+        role: "Departure point",
+        address: {
+          street: "Henry Hudson Drive",
+          city: "Englewood Cliffs",
+          state: "NJ",
+          zip: "07632",
+        },
+        geo: { lat: 40.875925, lng: -73.946678 },
+        marinaPhone: "(201) 518-6954",
+        speciesHref: "/species",
+        fishery:
+          "On the Hudson River below the Palisades cliffs in Palisades Interstate Park, just north of the George Washington Bridge.",
+        nearby: {
+          title: "Hiking near Englewood Boat Basin",
+          intro:
+            "The boat basin sits inside Palisades Interstate Park, so there is a lot to do on land before or after your trip.",
+          items: [
+            {
+              name: "Shore Trail (white markers)",
+              detail:
+                "A wide, level path along the Hudson. About a mile south of the boat basin is Ross Dock Picnic Area.",
+            },
+            {
+              name: "Dyckman Hill Trail (yellow markers)",
+              detail:
+                "Climbs about 340 feet from the boat basin to the Long Path on top of the cliffs.",
+            },
+            {
+              name: "Long Path (aqua markers)",
+              detail:
+                "Runs along the top of the Palisades, with views over the river and down to the boat basin.",
+            },
+            {
+              name: "Carpenter\u2019s Loop",
+              detail:
+                "Moderate. About 5.5 miles, 2.5 hours round trip, and can be shortened by about half. Starts and ends at Englewood Picnic Area.",
+            },
+            {
+              name: "Clinton Point Hike",
+              detail: "Challenging. About 8 miles, 5 hours round trip.",
+            },
+            {
+              name: "Englewood Picnic Area",
+              detail:
+                "Next to the boat basin, with picnic tables, grills, restrooms, a playground and Bloomer\u2019s Beach. Grounds are open year-round; restrooms may be closed in winter. Metered parking April through October.",
+            },
+          ],
+          sourceLabel: "Palisades Interstate Park (NJ)",
+          sourceHref: "https://njpalisades.org/englewood/",
+          mapHref: "https://njpalisades.org/wp-content/uploads/2025/03/hikeEnglewood.pdf",
+        },
+      },
     ],
     /**
      * Additional pickup locations the owner operates from but for which no
