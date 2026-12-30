@@ -86,6 +86,84 @@ export const siteConfig = {
         speciesHref: "/species",
         fishery:
           "On the Hudson River below the Palisades cliffs in Palisades Interstate Park, just north of the George Washington Bridge.",
+        /**
+         * Opening as of 2026-12-29. Sources, all owner-verifiable:
+         *  - Marina season May 1 – Oct 15: Englewood Marina, LLC "Summer 2026
+         *    Contract Agreement and Regulations" (clause 2), which also sets the
+         *    Oct 15 haul-out for winter storage. 2027 dates not yet published
+         *    by the marina — VERIFY before the season, then update this block.
+         *  - Striped bass season April 1 – Nov 30 north of the George Washington
+         *    Bridge, and closed to striper fishing Dec 1 – Mar 31: NYSDEC
+         *    "Striped Bass" and "Tidal Hudson River Special Regulations".
+         *  - Fluke May 4 – Sept 25 (2026 NJ rules): NJ DEP "Attention Anglers".
+         *  - Bluefish / weakfish presence: NJ DEP 2026 Marine Digest
+         *    "Where and When to Catch Fish" (bluefish Apr–Dec, weakfish May–Nov).
+         *  - Park hours, 5 mph basin limit, alcohol, after-hours parking:
+         *    Palisades Interstate Park regulations page.
+         *  - Saltwater Registry: individual anglers 16 and older must register,
+         *    except those fishing solely aboard a registered for-hire vessel:
+         *    NJDEP Saltwater Registry FAQ.
+         * No bag or size limits are published in this copy. Limits change by
+         * notice and differ either side of the state line — VERIFY each season
+         * before quoting any number on the site.
+         */
+        englewoodTrips: {
+          title: "Trips from Englewood Boat Basin",
+          intro:
+            "Englewood is our Hudson River dock, about two miles north of the George Washington Bridge. The river fishes differently from the ocean, so these are the trips we run from here.",
+          seasonNote:
+            "The marina's summer season runs May 1 to October 15, which sets the edges of our Englewood calendar. Fuel dock hours are 9 AM to 5 PM daily from May 1 through November 1.",
+          items: [
+            {
+              name: "Spring Striped Bass",
+              months: "May – June",
+              detail:
+                "Striped bass push up the Hudson to spawn each spring. New York's Hudson River season opens April 1, and our Englewood trips start when the marina opens on May 1.",
+            },
+            {
+              name: "Summer Striped Bass, Dawn and Dusk",
+              months: "June – August",
+              detail:
+                "Bass hold in the river through the summer. Short early-morning and evening trips fish the coolest, quietest hours on the water.",
+            },
+            {
+              name: "Summer Mixed Bag",
+              months: "May – September",
+              detail:
+                "Fluke, bluefish and weakfish in the same stretch of river. New Jersey's fluke season runs May 4 to September 25.",
+            },
+            {
+              name: "Sunset and Skyline Cruise",
+              months: "May – September",
+              detail:
+                "A non-fishing cruise south past the George Washington Bridge, with the Manhattan skyline to one side and the Palisades cliffs to the other. The park closes at 9 PM from April through October, so these trips are back before then.",
+            },
+            {
+              name: "Fall Striped Bass",
+              months: "September – October 15",
+              detail:
+                "The fall feed is the last window here. The marina's summer contracts end October 15, so our Englewood trips stop for the year after that.",
+            },
+          ],
+          rules: {
+            title: "Park rules that affect your trip",
+            items: [
+              "Park hours are 6 AM to 9 PM April through October and 6 AM to 7 PM November through March. After-hours and overnight parking are prohibited.",
+              "Boat basin and anchorage areas are a 5 mph zone.",
+              "All state size and possession limits apply. Striped bass rules differ on either side of the George Washington Bridge, so the captain briefs the rules in force for your trip. If you also fish from shore on your own, anglers 16 and older need the free New Jersey Saltwater Registry permit; fishing solely aboard a registered charter vessel is exempt.",
+              "Alcohol is not allowed in the park without a park permit, so please leave it in the car or on the boat.",
+            ],
+          },
+          sourceLabel: "Palisades Interstate Park",
+          sourceHref: "https://njpalisades.org/boating/",
+          rulesHref: "https://njpalisades.org/regulations/",
+          seasonSourceLabel: "New York State DEC (Hudson River striped bass)",
+          seasonSourceHref:
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/tidal-hudson-river-special-regulations",
+          limitsSourceLabel: "NJ Fish & Wildlife marine seasons",
+          limitsSourceHref:
+            "https://dep.nj.gov/njfw/fishing/marine/seasons-and-regulations/",
+        },
         nearby: {
           title: "Hiking near Englewood Boat Basin",
           intro:
