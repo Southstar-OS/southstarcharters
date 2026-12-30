@@ -223,6 +223,91 @@ export default function ContactPage() {
             ))}
           </div>
 
+          {/* Which trips run from a departure point (sourced, see lib/site.ts) */}
+          {locations.departurePoints.map((dp) =>
+            "englewoodTrips" in dp ? (
+              <div
+                key={`${dp.name}-trips`}
+                className="mt-10 rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200"
+              >
+                <h3 className="text-xl font-bold text-slate-900">
+                  {dp.englewoodTrips.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                  {dp.englewoodTrips.intro}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                  {dp.englewoodTrips.seasonNote}
+                </p>
+                <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+                  {dp.englewoodTrips.items.map((trip) => (
+                    <li key={trip.name} className="text-sm leading-relaxed">
+                      <span className="font-semibold text-slate-900">
+                        {trip.name}
+                      </span>
+                      <span className="block text-xs font-semibold uppercase tracking-wide text-sky-700">
+                        {trip.months}
+                      </span>
+                      <span className="mt-1 block text-slate-600">
+                        {trip.detail}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+
+                <h4 className="mt-6 text-base font-bold text-slate-900">
+                  {dp.englewoodTrips.rules.title}
+                </h4>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-relaxed text-slate-600">
+                  {dp.englewoodTrips.rules.items.map((rule) => (
+                    <li key={rule}>{rule}</li>
+                  ))}
+                </ul>
+
+                <p className="mt-5 text-xs text-slate-500">
+                  Dock, hours and park rules from{" "}
+                  <a
+                    href={dp.englewoodTrips.sourceHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-slate-700"
+                  >
+                    {dp.englewoodTrips.sourceLabel}
+                  </a>{" "}
+                  and the{" "}
+                  <a
+                    href={dp.englewoodTrips.rulesHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-slate-700"
+                  >
+                    park regulations
+                  </a>
+                  . Season dates from{" "}
+                  <a
+                    href={dp.englewoodTrips.seasonSourceHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-slate-700"
+                  >
+                    {dp.englewoodTrips.seasonSourceLabel}
+                  </a>{" "}
+                  and{" "}
+                  <a
+                    href={dp.englewoodTrips.limitsSourceHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-slate-700"
+                  >
+                    {dp.englewoodTrips.limitsSourceLabel}
+                  </a>
+                  . Rules and conditions can change, so confirm with us when you
+                  book.
+                </p>
+              </div>
+            ) : null,
+          )}
+
           {/* Things to do near a departure point (sourced, see lib/site.ts) */}
           {locations.departurePoints.map((dp) =>
             "nearby" in dp ? (
