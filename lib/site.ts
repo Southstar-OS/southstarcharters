@@ -98,8 +98,11 @@ export const siteConfig = {
          *  - Fluke May 4 – Sept 25 (2026 NJ rules): NJ DEP "Attention Anglers".
          *  - Bluefish / weakfish presence: NJ DEP 2026 Marine Digest
          *    "Where and When to Catch Fish" (bluefish Apr–Dec, weakfish May–Nov).
-         *  - Park hours, 5 mph basin limit, alcohol, registry, after-hours parking:
+         *  - Park hours, 5 mph basin limit, alcohol, after-hours parking:
          *    Palisades Interstate Park regulations page.
+         *  - Saltwater Registry: individual anglers 16 and older must register,
+         *    except those fishing solely aboard a registered for-hire vessel:
+         *    NJDEP Saltwater Registry FAQ.
          * No bag or size limits are published in this copy. Limits change by
          * notice and differ either side of the state line — VERIFY each season
          * before quoting any number on the site.
@@ -147,7 +150,7 @@ export const siteConfig = {
             items: [
               "Park hours are 6 AM to 9 PM April through October and 6 AM to 7 PM November through March. After-hours and overnight parking are prohibited.",
               "Boat basin and anchorage areas are a 5 mph zone.",
-              "All state size and possession limits apply. Striped bass rules differ on either side of the George Washington Bridge, so the captain briefs the rules in force for your trip. Anglers 16 and older need the free New Jersey Saltwater Registry permit.",
+              "All state size and possession limits apply. Striped bass rules differ on either side of the George Washington Bridge, so the captain briefs the rules in force for your trip. If you also fish from shore on your own, anglers 16 and older need the free New Jersey Saltwater Registry permit; fishing solely aboard a registered charter vessel is exempt.",
               "Alcohol is not allowed in the park without a park permit, so please leave it in the car or on the boat.",
             ],
           },
